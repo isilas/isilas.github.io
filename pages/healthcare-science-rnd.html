@@ -20,6 +20,7 @@
     }
     .health-overlay .health-sketch-inset { right: 3%; bottom: 4%; width: 35%; }
     .health-overlay .health-micrograph-inset { left: 3%; top: 5%; width: 20%; }
+    .health-overlay .health-treatment-inset { right: 3%; top: 20%; width: 20%; }
   </style>
 </head>
 <body class="sketch-page">
@@ -124,8 +125,11 @@
           <div class="kicker">Clinical photonics</div>
           <h3>Portable spectrometer for laser tattoo removal</h3>
           <figure class="health-illustration">
-            <img src="../assets/health-rnd/portable-spectrometer.svg" width="300" height="180" loading="lazy" alt="Compact spectrometer with a fiber-optic probe pointed at pigment swatches" />
-            <figcaption class="caption">Concept illustration of a portable spectrometer measuring pigment samples.</figcaption>
+            <div class="health-overlay">
+              <img src="../assets/health-rnd/portable-spectrometer.svg" width="300" height="180" loading="lazy" alt="Compact spectrometer with a fiber-optic probe pointed at pigment swatches" />
+              <img class="health-inset health-treatment-inset" src="../assets/health-rnd/laser-tattoo-removal.webp" width="400" height="400" loading="lazy" alt="Clinician holding a laser handpiece over a tattoo on a patient’s forearm" />
+            </div>
+            <figcaption class="caption">Portable spectrometer concept with an AI-generated inset depicting laser tattoo removal.</figcaption>
           </figure>
           <p>Assembled laboratory apparatus to measure the absorbance spectra of tattoo inks in phantom skin, then analyzed the optical spectra with self-written MATLAB scripts alongside the lab setup. I built a portable version of the spectrometer that reproduced the functionality of the lab-scale instrument — informing the wavelengths and energy parameters relevant to safe, effective treatment.</p>
           <ul class="fact-list">

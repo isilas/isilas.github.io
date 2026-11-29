@@ -12,6 +12,14 @@
   <style>
     .health-illustration { margin: 1rem 0; }
     .health-illustration img { width: 100%; margin: 0; }
+    .health-overlay { position: relative; }
+    .health-overlay .health-inset {
+      position: absolute;
+      border: 3px solid #fbf7ec;
+      box-shadow: 2px 3px 0 #293b4860;
+    }
+    .health-overlay .health-sketch-inset { right: 3%; bottom: 4%; width: 35%; }
+    .health-overlay .health-micrograph-inset { left: 3%; top: 5%; width: 20%; }
   </style>
 </head>
 <body class="sketch-page">
@@ -71,8 +79,15 @@
         <div class="kicker">Health innovation programming</div>
         <h2>Health Tech Innovation Challenge</h2>
         <figure class="health-illustration">
-          <img src="../assets/health-rnd/health-tech-challenge.svg" width="300" height="180" loading="lazy" alt="Prototype and design notes linked by a dashed line to review symbols" />
-          <figcaption class="caption">Concept drawing of health-device prototyping and review.</figcaption>
+          <div class="health-overlay">
+            <img src="../assets/health-rnd/ideas-clinic-room.webp" width="1000" height="753" loading="lazy" alt="Wide view of student teams working in the IDEAs Clinic workshop" />
+            <img class="health-inset health-sketch-inset" src="../assets/health-rnd/health-tech-challenge.svg" width="300" height="180" loading="lazy" alt="Concept sketch of health-device prototyping and review" />
+          </div>
+          <figcaption class="caption">The IDEAs Clinic workshop during the Toyota Innovation Challenge, with a health-device prototyping sketch. <a href="https://uwaterloo.ca/engineering-ideas-clinic/co-curricular-activities/toyota-innovation-challenge">Photo from the University of Waterloo</a>.</figcaption>
+        </figure>
+        <figure class="health-illustration">
+          <img src="../assets/health-rnd/team-vitalrest.webp" width="480" height="197" loading="lazy" alt="Three Team VitalRest members at the IDEAs Clinic" />
+          <figcaption class="caption">Team VitalRest, winners of the 2025 Health Tech Innovation Challenge, at the IDEAs Clinic. <a href="https://uwaterloo.ca/engineering/news/students-design-solutions-better-elderly-patient-care">Photo from Waterloo Engineering</a>.</figcaption>
         </figure>
         <p>The IDEAs Clinic Health Tech Innovation Challenge is a fast-paced, multidisciplinary experience where Engineering and Health students address real, complex health challenges with stakeholders — ideation, prototyping, iteration, and final presentations. It sits within the Clinic's Health Hub, which frames work around med tech, patient care, ethical design, and cross-disciplinary collaboration.</p>
         <div class="tag-row"><span class="tag">Health systems</span><span class="tag">Prototyping</span><span class="tag">Human-centred design</span><span class="tag">Stakeholders</span></div>
@@ -92,8 +107,11 @@
           <div class="kicker">Neurovascular imaging</div>
           <h3>Two-photon microscopy correction scheme</h3>
           <figure class="health-illustration">
-            <img src="../assets/health-rnd/two-photon-microscopy.svg" width="300" height="180" loading="lazy" alt="Microscope objective focusing light into a sample with branching blood vessels" />
-            <figcaption class="caption">Concept illustration of two-photon imaging through a vascular sample.</figcaption>
+            <div class="health-overlay">
+              <img src="../assets/health-rnd/two-photon-microscopy.svg" width="300" height="180" loading="lazy" alt="Engineering sketch of a microscope objective focusing into a vascular sample" />
+              <img class="health-inset health-micrograph-inset" src="../assets/health-rnd/two-photon-vascular-micrograph.webp" width="274" height="275" loading="lazy" alt="Grayscale two-photon micrograph showing branching blood vessels" />
+            </div>
+            <figcaption class="caption">Two-photon microscopy concept with a cropped reference micrograph from <a href="https://commons.wikimedia.org/wiki/File:Two-photon_microscopy_of_in_vivo_brain_function.jpg">Kherlopian et al. (2008), panel C</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
           </figure>
           <p>Built a simulation of two-photon laser scanning microscopy (TPLSM) to derive images of vascular structures in rodent cortices. I analyzed 3D models of specimen vasculature and their corresponding images in MATLAB, then compiled and corrected image sets to generate data justifying a correction scheme for hemodynamic imaging. Presented the work as a poster at the OSAPS conference.</p>
           <ul class="fact-list">

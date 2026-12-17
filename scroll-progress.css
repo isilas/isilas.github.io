@@ -4,7 +4,7 @@
   z-index: 90;
   inset-block-start: 84px;
   inset-block-end: max(20px, env(safe-area-inset-bottom));
-  inset-inline-start: max(10px, env(safe-area-inset-left));
+  inset-inline-end: max(10px, env(safe-area-inset-right));
   width: 4px;
   pointer-events: none;
   border-radius: 4px;
@@ -35,7 +35,7 @@
 @media (max-width: 760px) {
   .page-scroll-progress {
     inset-block-start: 74px;
-    inset-inline-start: max(4px, env(safe-area-inset-left));
+    inset-inline-end: max(4px, env(safe-area-inset-right));
     width: 3px;
   }
   .page-scroll-progress__marker { width: 5px; height: 5px; }

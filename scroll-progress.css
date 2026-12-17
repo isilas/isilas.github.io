@@ -1,0 +1,49 @@
+/* A quiet blue-ink page progress rail; native scrolling stays available. */
+.page-scroll-progress {
+  position: fixed;
+  z-index: 90;
+  inset-block-start: 84px;
+  inset-block-end: max(20px, env(safe-area-inset-bottom));
+  inset-inline-end: max(10px, env(safe-area-inset-right));
+  width: 4px;
+  pointer-events: none;
+  border-radius: 4px;
+  background: rgba(36, 86, 143, 0.17);
+  --reading-progress: 0;
+  color: #24568f;
+}
+.page-scroll-progress[hidden] { display: none; }
+.page-scroll-progress__fill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: currentColor;
+  transform: scaleY(var(--reading-progress));
+  transform-origin: top center;
+}
+.page-scroll-progress__marker {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--reading-progress) * 100%);
+  width: 7px;
+  height: 7px;
+  border: 1px solid #f5f0e5;
+  border-radius: 50%;
+  background: currentColor;
+  transform: translate(-50%, -50%);
+}
+@media (max-width: 760px) {
+  .page-scroll-progress {
+    inset-block-start: 74px;
+    inset-inline-end: max(4px, env(safe-area-inset-right));
+    width: 3px;
+  }
+  .page-scroll-progress__marker { width: 5px; height: 5px; }
+}
+@media (max-height: 320px), print {
+  .page-scroll-progress { display: none; }
+}
+@media (forced-colors: active) {
+  .page-scroll-progress { background: GrayText; color: Highlight; forced-color-adjust: none; }
+  .page-scroll-progress__marker { border-color: Canvas; }
+}
